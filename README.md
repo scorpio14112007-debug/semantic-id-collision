@@ -1,6 +1,6 @@
 # Lựa chọn chiến lược xử lý va chạm Semantic ID trong hệ thống gợi ý sinh
 
-Tên tiếng Anh: Learning to Select Post-Tokenization Strategies for Semantic ID Collisions in Generative Recommendation
+Tên tiếng Anh: Machine Learning-Based Selection of Collision Resolution Strategies for Semantic IDs Using Content and Behavioral Features: Can It Outperform the Best Fixed Strategy?
 
 Tác giả: Đoàn Ngọc Huyền Trân, Đại học Kinh tế TP. Hồ Chí Minh (UEH)
 
