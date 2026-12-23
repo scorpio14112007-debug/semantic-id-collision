@@ -1,4 +1,4 @@
-# Lựa chọn chiến lược xử lý va chạm Semantic ID trong hệ thống gợi ý sinh
+# Lựa chọn chiến lược xử lý va chạm Semantic ID bằng học máy dựa trên các đặc trưng nội dung và hành vi: Liệu có thể vượt trội hơn chiến lược cố định tốt nhất?
 
 Tên tiếng Anh: Machine Learning-Based Selection of Collision Resolution Strategies for Semantic IDs Using Content and Behavioral Features: Can It Outperform the Best Fixed Strategy?
 
