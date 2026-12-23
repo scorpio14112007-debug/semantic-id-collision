@@ -1,0 +1,17 @@
+{
+  "RQ1": "ρ = 0.226 CI95% [0.130, 0.319] → H1 được ủng hộ",
+  "RQ2": {
+    "best": "Ridge / Content+Behavior",
+    "supported_i": false,
+    "supported_ii": false,
+    "importance": {
+      "Base": 0.11685933229895504,
+      "Content": -0.0454345733451951,
+      "Behavior": -0.06174933742047269
+    }
+  },
+  "RQ3": "Δ NDCG@10 = -0.00007 CI95% [-0.00064, +0.00058]; NP-CI cận trên -0.0550 → tiêu chí thành công KHÔNG đạt (kết quả hợp lệ)",
+  "exploratory": true,
+  "best_fixed": "Content",
+  "cfg_hash": "0bbac5508121ae43"
+}

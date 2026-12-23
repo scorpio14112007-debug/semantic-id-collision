@@ -1,0 +1,14 @@
+{
+  "best_fixed": "Content",
+  "rule_size2": "Popularity",
+  "rq2_model": "Ridge",
+  "rq2_featset": "Content+Behavior",
+  "exploratory": true,
+  "choice_counts": {
+    "Popularity": 348,
+    "Random": 24,
+    "Content": 18
+  },
+  "choice_hash": "4bb3bc4331cc3ab6",
+  "cfg_hash": "0bbac5508121ae43"
+}
